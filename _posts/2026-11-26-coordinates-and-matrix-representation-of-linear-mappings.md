@@ -84,7 +84,7 @@ $$
 \end{align}
 $$
 
-이때 $j \in \set{1,\ldots,n}$에 대해 각 $T(\mathbf{v}_j)$는 $W$의 basis $C = \set{\mathbf{w}_1,\ldots,\mathbf{w}_m}$의 unique linear combination으로 나타낼 수 있다. 그 linear combination의 각 $\mathbf{w}_i$에 대응되는 coefficient를 $a_{ij}$라고 하자.
+이때 $j \in \set{1,\ldots,n}$에 대해 각 $T{(\mathbf{v}_j)}$는 $W$의 basis $C = \set{\mathbf{w}_1,\ldots,\mathbf{w}_m}$의 unique linear combination으로 나타낼 수 있다. 그 linear combination의 각 $\mathbf{w}_i$에 대응되는 coefficient를 $a_{ij}$라고 하자.
 
 $$
 T(\mathbf{v}_j) = a_{1j}\mathbf{w}_1 + \cdots + a_{mj}\mathbf{w}_m
